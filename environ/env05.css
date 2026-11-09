@@ -1,0 +1,93 @@
+body {
+    background-image: image-set("imgs/env4Night.png");
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+p {
+    background-color: black;
+    padding: 20px;
+    color: rgb(218, 199, 151);
+}
+
+
+
+#caption {
+    color: crimson;
+    margin-left: 400px;
+}
+
+#maind {
+    display: flex;
+    gap: 20px;
+}
+
+#maind img {
+    height: 50vh;
+    width: auto;
+}
+
+.endman {
+    width: 500px;
+    border-style: solid;
+    border-color: crimson;
+    border-width: 3px;
+    z-index: 1;
+}
+
+.overlay {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    opacity: 0.5;
+    z-index: 0;
+}
+
+#bod {
+    display: block;
+    padding: 100px;
+}
+
+#envIn {
+    display: block;
+    margin-left: 10%;
+    margin-right: 10%;
+    background-color: black;
+    padding: 50px;
+}
+
+
+#envIn button {
+    background-color: black;
+    color: rgb(218, 199, 151);
+    border-radius: 10%;
+    padding: 15px;
+}
+
+#envIn button:hover {
+    background-color: indigo;
+}
+
+#envOut {
+    display: flex;
+    max-width: 100vw;
+}
+
+#warning p {
+    padding: 200px;
+    color: rgb(218, 199, 151);
+    align-content: center;
+    background: rgba(20, 3, 3, 0.8);
+}
+
+#warning {
+    display: block;
+    position: absolute;
+    margin-right: 25lvw;
+    margin-left: 25lvw;
+    margin-top: 10vh;
+    z-index: 2;
+}
+
+.invisible#warning {
+    display: none;
+}
