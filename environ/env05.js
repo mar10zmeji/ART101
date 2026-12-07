@@ -15,7 +15,12 @@ $("#btn2").click(function () {
         isMoving: true,
         favElement: envElements[coun - 1]
     };
-    $("#envIn").after("<p>This is anomaly #" + coun + ", an " + mainEntity.name + " and it's interested in " + mainEntity.favElement);
+      if (coun <= envElements.length){
+         $("#envIn").after("<p>This is anomaly #" + coun + ", an " + mainEntity.name + " and it's interested in " + mainEntity.favElement);
+    }
+    else {
+         $("#envIn").after("<p>This is anomaly #" + coun + ", an " + mainEntity.name + " and it's interested in nothing particular.")
+    }
 });
 
 function changeT(inp) {
